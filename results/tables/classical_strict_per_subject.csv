@@ -1,0 +1,310 @@
+model,subject,fold,n_trials,bal_acc,above_chance
+Chance (majority class),1,0,45,0.5,False
+Chance (majority class),2,4,45,0.5,False
+Chance (majority class),3,3,45,0.5,False
+Chance (majority class),4,2,45,0.5,False
+Chance (majority class),5,4,45,0.5,False
+Chance (majority class),6,3,45,0.5,False
+Chance (majority class),7,2,45,0.5,False
+Chance (majority class),8,1,45,0.5,False
+Chance (majority class),9,3,45,0.5,False
+Chance (majority class),10,1,45,0.5,False
+Chance (majority class),11,2,45,0.5,False
+Chance (majority class),12,0,45,0.5,False
+Chance (majority class),13,2,45,0.5,False
+Chance (majority class),14,1,45,0.5,False
+Chance (majority class),15,0,45,0.5,False
+Chance (majority class),16,4,45,0.5,False
+Chance (majority class),17,1,45,0.5,False
+Chance (majority class),18,0,45,0.5,False
+Chance (majority class),19,4,45,0.5,False
+Chance (majority class),20,3,45,0.5,False
+Chance (majority class),21,2,45,0.5,False
+Chance (majority class),22,1,45,0.5,False
+Chance (majority class),23,0,45,0.5,False
+Chance (majority class),24,4,45,0.5,False
+Chance (majority class),25,3,45,0.5,False
+Chance (majority class),26,2,45,0.5,False
+Chance (majority class),27,1,45,0.5,False
+Chance (majority class),28,3,45,0.5,False
+Chance (majority class),29,2,45,0.5,False
+Chance (majority class),30,3,45,0.5,False
+Chance (majority class),31,4,45,0.5,False
+Chance (majority class),32,0,45,0.5,False
+Chance (majority class),33,3,45,0.5,False
+Chance (majority class),34,1,43,0.5,False
+Chance (majority class),35,0,45,0.5,False
+Chance (majority class),36,1,45,0.5,False
+Chance (majority class),37,3,43,0.5,False
+Chance (majority class),39,4,45,0.5,False
+Chance (majority class),40,0,45,0.5,False
+Chance (majority class),41,4,44,0.5,False
+Chance (majority class),42,2,45,0.5,False
+Chance (majority class),43,1,45,0.5,False
+Chance (majority class),44,0,45,0.5,False
+Chance (majority class),45,4,45,0.5,False
+Chance (majority class),46,3,45,0.5,False
+Chance (majority class),47,2,45,0.5,False
+Chance (majority class),48,1,45,0.5,False
+Chance (majority class),49,4,45,0.5,False
+Chance (majority class),50,3,45,0.5,False
+Chance (majority class),51,1,45,0.5,False
+Chance (majority class),52,2,45,0.5,False
+Chance (majority class),53,2,45,0.5,False
+Chance (majority class),54,0,45,0.5,False
+Chance (majority class),55,4,45,0.5,False
+Chance (majority class),56,3,45,0.5,False
+Chance (majority class),57,1,45,0.5,False
+Chance (majority class),58,0,45,0.5,False
+Chance (majority class),59,4,45,0.5,False
+Chance (majority class),60,4,45,0.5,False
+Chance (majority class),61,0,45,0.5,False
+Chance (majority class),62,1,45,0.5,False
+Chance (majority class),63,2,45,0.5,False
+Chance (majority class),64,4,44,0.5,False
+Chance (majority class),65,3,45,0.5,False
+Chance (majority class),66,2,45,0.5,False
+Chance (majority class),67,3,45,0.5,False
+Chance (majority class),68,1,45,0.5,False
+Chance (majority class),69,3,45,0.5,False
+Chance (majority class),70,0,45,0.5,False
+Chance (majority class),71,4,45,0.5,False
+Chance (majority class),72,0,43,0.5,False
+Chance (majority class),73,0,42,0.5,False
+Chance (majority class),74,2,43,0.5,False
+Chance (majority class),75,3,45,0.5,False
+Chance (majority class),76,2,42,0.5,False
+Chance (majority class),77,2,45,0.5,False
+Chance (majority class),78,1,45,0.5,False
+Chance (majority class),79,0,45,0.5,False
+Chance (majority class),80,4,45,0.5,False
+Chance (majority class),81,2,45,0.5,False
+Chance (majority class),82,2,45,0.5,False
+Chance (majority class),83,1,45,0.5,False
+Chance (majority class),84,0,45,0.5,False
+Chance (majority class),85,4,45,0.5,False
+Chance (majority class),86,3,45,0.5,False
+Chance (majority class),87,2,45,0.5,False
+Chance (majority class),90,1,45,0.5,False
+Chance (majority class),91,0,45,0.5,False
+Chance (majority class),93,4,45,0.5,False
+Chance (majority class),94,3,45,0.5,False
+Chance (majority class),95,2,45,0.5,False
+Chance (majority class),96,1,45,0.5,False
+Chance (majority class),97,0,45,0.5,False
+Chance (majority class),98,4,45,0.5,False
+Chance (majority class),99,3,45,0.5,False
+Chance (majority class),101,1,45,0.5,False
+Chance (majority class),102,1,42,0.5,False
+Chance (majority class),103,0,45,0.5,False
+Chance (majority class),105,4,45,0.5,False
+Chance (majority class),106,3,45,0.5,False
+Chance (majority class),107,2,45,0.5,False
+Chance (majority class),108,1,45,0.5,False
+Chance (majority class),109,0,45,0.5,False
+CSP+LDA,1,0,45,0.7539525691699605,True
+CSP+LDA,2,4,45,0.6383399209486166,False
+CSP+LDA,3,3,45,0.45948616600790515,False
+CSP+LDA,4,2,45,0.5869565217391304,False
+CSP+LDA,5,4,45,0.5,False
+CSP+LDA,6,3,45,0.5565476190476191,False
+CSP+LDA,7,2,45,0.9545454545454546,True
+CSP+LDA,8,1,45,0.5207509881422925,False
+CSP+LDA,9,3,45,0.6309523809523809,False
+CSP+LDA,10,1,45,0.5982142857142857,False
+CSP+LDA,11,2,45,0.5,False
+CSP+LDA,12,0,45,0.5803571428571428,False
+CSP+LDA,13,2,45,0.5434782608695652,False
+CSP+LDA,14,1,45,0.48023715415019763,False
+CSP+LDA,15,0,45,0.8695652173913043,True
+CSP+LDA,16,4,45,0.6136363636363636,False
+CSP+LDA,17,1,45,0.5454545454545454,False
+CSP+LDA,18,0,45,0.5,False
+CSP+LDA,19,4,45,0.7144268774703557,True
+CSP+LDA,20,3,45,0.6442687747035574,False
+CSP+LDA,21,2,45,0.5892857142857143,False
+CSP+LDA,22,1,45,0.5,False
+CSP+LDA,23,0,45,0.7302371541501976,True
+CSP+LDA,24,4,45,0.4535573122529644,False
+CSP+LDA,25,3,45,0.6304347826086957,False
+CSP+LDA,26,2,45,0.8690476190476191,True
+CSP+LDA,27,1,45,0.5830039525691699,False
+CSP+LDA,28,3,45,0.5424901185770751,False
+CSP+LDA,29,2,45,0.8478260869565217,True
+CSP+LDA,30,3,45,0.5744047619047619,False
+CSP+LDA,31,4,45,0.8201581027667983,True
+CSP+LDA,32,0,45,0.7410714285714286,True
+CSP+LDA,33,3,45,0.7075098814229248,True
+CSP+LDA,34,1,43,0.9080086580086579,True
+CSP+LDA,35,0,45,0.5652173913043478,False
+CSP+LDA,36,1,45,0.491106719367589,False
+CSP+LDA,37,3,43,0.5,False
+CSP+LDA,39,4,45,0.525691699604743,False
+CSP+LDA,40,0,45,0.5773809523809523,False
+CSP+LDA,41,4,44,0.7153209109730849,True
+CSP+LDA,42,2,45,0.8478260869565217,True
+CSP+LDA,43,1,45,0.8409090909090908,True
+CSP+LDA,44,0,45,0.8003952569169961,True
+CSP+LDA,45,4,45,0.5474308300395256,False
+CSP+LDA,46,3,45,0.6086956521739131,False
+CSP+LDA,47,2,45,0.5148809523809523,False
+CSP+LDA,48,1,45,0.6946640316205533,True
+CSP+LDA,49,4,45,0.8221343873517787,True
+CSP+LDA,50,3,45,0.733201581027668,True
+CSP+LDA,51,1,45,0.5982142857142857,False
+CSP+LDA,52,2,45,0.7708333333333333,True
+CSP+LDA,53,2,45,0.6403162055335968,False
+CSP+LDA,54,0,45,0.6284584980237153,False
+CSP+LDA,55,4,45,0.6936758893280632,True
+CSP+LDA,56,3,45,0.7974308300395256,True
+CSP+LDA,57,1,45,0.5625,False
+CSP+LDA,58,0,45,0.5327380952380952,False
+CSP+LDA,59,4,45,0.5,False
+CSP+LDA,60,4,45,0.7144268774703557,True
+CSP+LDA,61,0,45,0.708498023715415,True
+CSP+LDA,62,1,45,0.6818181818181819,True
+CSP+LDA,63,2,45,0.5,False
+CSP+LDA,64,4,44,0.5610766045548654,False
+CSP+LDA,65,3,45,0.6636904761904762,True
+CSP+LDA,66,2,45,0.46640316205533594,False
+CSP+LDA,67,3,45,0.5,False
+CSP+LDA,68,1,45,0.6492094861660079,True
+CSP+LDA,69,3,45,0.6190476190476191,False
+CSP+LDA,70,0,45,0.7826086956521738,True
+CSP+LDA,71,4,45,0.7371541501976284,True
+CSP+LDA,72,0,43,0.9523809523809523,True
+CSP+LDA,73,0,42,0.6904761904761905,True
+CSP+LDA,74,2,43,0.6190476190476191,False
+CSP+LDA,75,3,45,0.6729249011857708,True
+CSP+LDA,76,2,42,0.47619047619047616,False
+CSP+LDA,77,2,45,0.45535714285714285,False
+CSP+LDA,78,1,45,0.4515810276679842,False
+CSP+LDA,79,0,45,0.5434782608695652,False
+CSP+LDA,80,4,45,0.6037549407114624,False
+CSP+LDA,81,2,45,0.5,False
+CSP+LDA,82,2,45,0.5,False
+CSP+LDA,83,1,45,0.607707509881423,False
+CSP+LDA,84,0,45,0.516798418972332,False
+CSP+LDA,85,4,45,0.9555335968379447,True
+CSP+LDA,86,3,45,0.775691699604743,True
+CSP+LDA,87,2,45,0.5227272727272727,False
+CSP+LDA,90,1,45,0.5286561264822134,False
+CSP+LDA,91,0,45,0.6936758893280632,True
+CSP+LDA,93,4,45,0.7588932806324111,True
+CSP+LDA,94,3,45,0.6590909090909091,True
+CSP+LDA,95,2,45,0.49604743083003955,False
+CSP+LDA,96,1,45,0.45849802371541504,False
+CSP+LDA,97,0,45,0.4782608695652174,False
+CSP+LDA,98,4,45,0.5118577075098814,False
+CSP+LDA,99,3,45,0.4644268774703557,False
+CSP+LDA,101,1,45,0.39624505928853754,False
+CSP+LDA,102,1,42,0.6904761904761905,True
+CSP+LDA,103,0,45,0.6482213438735178,True
+CSP+LDA,105,4,45,0.5,False
+CSP+LDA,106,3,45,0.6041666666666666,False
+CSP+LDA,107,2,45,0.5595238095238095,False
+CSP+LDA,108,1,45,0.717391304347826,True
+CSP+LDA,109,0,45,0.5,False
+Riemannian TS+LR,1,0,45,0.6304347826086957,False
+Riemannian TS+LR,2,4,45,0.7964426877470356,True
+Riemannian TS+LR,3,3,45,0.5029644268774703,False
+Riemannian TS+LR,4,2,45,0.5,False
+Riemannian TS+LR,5,4,45,0.5267857142857143,False
+Riemannian TS+LR,6,3,45,0.5238095238095238,False
+Riemannian TS+LR,7,2,45,0.5,False
+Riemannian TS+LR,8,1,45,0.5237154150197628,False
+Riemannian TS+LR,9,3,45,0.5059523809523809,False
+Riemannian TS+LR,10,1,45,0.7440476190476191,True
+Riemannian TS+LR,11,2,45,0.46837944664031617,False
+Riemannian TS+LR,12,0,45,0.6517857142857142,True
+Riemannian TS+LR,13,2,45,0.6907114624505929,True
+Riemannian TS+LR,14,1,45,0.5424901185770751,False
+Riemannian TS+LR,15,0,45,0.7539525691699605,True
+Riemannian TS+LR,16,4,45,0.5237154150197628,False
+Riemannian TS+LR,17,1,45,0.5316205533596838,False
+Riemannian TS+LR,18,0,45,0.47529644268774707,False
+Riemannian TS+LR,19,4,45,0.5859683794466404,False
+Riemannian TS+LR,20,3,45,0.5237154150197628,False
+Riemannian TS+LR,21,2,45,0.5,False
+Riemannian TS+LR,22,1,45,0.5,False
+Riemannian TS+LR,23,0,45,0.7381422924901186,True
+Riemannian TS+LR,24,4,45,0.5,False
+Riemannian TS+LR,25,3,45,0.5780632411067194,False
+Riemannian TS+LR,26,2,45,0.7172619047619048,True
+Riemannian TS+LR,27,1,45,0.491106719367589,False
+Riemannian TS+LR,28,3,45,0.607707509881423,False
+Riemannian TS+LR,29,2,45,0.5652173913043478,False
+Riemannian TS+LR,30,3,45,0.6190476190476191,False
+Riemannian TS+LR,31,4,45,0.7984189723320159,True
+Riemannian TS+LR,32,0,45,0.5476190476190477,False
+Riemannian TS+LR,33,3,45,0.7569169960474309,True
+Riemannian TS+LR,34,1,43,0.8387445887445888,True
+Riemannian TS+LR,35,0,45,0.6304347826086957,False
+Riemannian TS+LR,36,1,45,0.5227272727272727,False
+Riemannian TS+LR,37,3,43,0.5,False
+Riemannian TS+LR,39,4,45,0.6926877470355731,True
+Riemannian TS+LR,40,0,45,0.6428571428571428,False
+Riemannian TS+LR,41,4,44,0.5600414078674948,False
+Riemannian TS+LR,42,2,45,0.7391304347826086,True
+Riemannian TS+LR,43,1,45,0.6511857707509882,True
+Riemannian TS+LR,44,0,45,0.7786561264822134,True
+Riemannian TS+LR,45,4,45,0.5,False
+Riemannian TS+LR,46,3,45,0.6245059288537549,False
+Riemannian TS+LR,47,2,45,0.4583333333333333,False
+Riemannian TS+LR,48,1,45,0.6294466403162056,False
+Riemannian TS+LR,49,4,45,0.7806324110671936,True
+Riemannian TS+LR,50,3,45,0.6669960474308301,True
+Riemannian TS+LR,51,1,45,0.6934523809523809,True
+Riemannian TS+LR,52,2,45,0.7529761904761905,True
+Riemannian TS+LR,53,2,45,0.6660079051383399,True
+Riemannian TS+LR,54,0,45,0.5652173913043478,False
+Riemannian TS+LR,55,4,45,0.8685770750988142,True
+Riemannian TS+LR,56,3,45,0.6956521739130435,True
+Riemannian TS+LR,57,1,45,0.6428571428571428,False
+Riemannian TS+LR,58,0,45,0.5,False
+Riemannian TS+LR,59,4,45,0.4791666666666667,False
+Riemannian TS+LR,60,4,45,0.7786561264822134,True
+Riemannian TS+LR,61,0,45,0.6818181818181819,True
+Riemannian TS+LR,62,1,45,0.5454545454545454,False
+Riemannian TS+LR,63,2,45,0.5217391304347826,False
+Riemannian TS+LR,64,4,44,0.7267080745341614,True
+Riemannian TS+LR,65,3,45,0.7589285714285714,True
+Riemannian TS+LR,66,2,45,0.4535573122529644,False
+Riemannian TS+LR,67,3,45,0.49703557312252966,False
+Riemannian TS+LR,68,1,45,0.6146245059288538,False
+Riemannian TS+LR,69,3,45,0.7142857142857142,True
+Riemannian TS+LR,70,0,45,0.717391304347826,True
+Riemannian TS+LR,71,4,45,0.6521739130434783,True
+Riemannian TS+LR,72,0,43,0.8625541125541125,True
+Riemannian TS+LR,73,0,42,0.7619047619047619,True
+Riemannian TS+LR,74,2,43,0.5238095238095238,False
+Riemannian TS+LR,75,3,45,0.6067193675889329,False
+Riemannian TS+LR,76,2,42,0.5476190476190476,False
+Riemannian TS+LR,77,2,45,0.5773809523809523,False
+Riemannian TS+LR,78,1,45,0.4535573122529644,False
+Riemannian TS+LR,79,0,45,0.6007905138339921,False
+Riemannian TS+LR,80,4,45,0.6007905138339921,False
+Riemannian TS+LR,81,2,45,0.5,False
+Riemannian TS+LR,82,2,45,0.5434782608695652,False
+Riemannian TS+LR,83,1,45,0.5859683794466404,False
+Riemannian TS+LR,84,0,45,0.5988142292490118,False
+Riemannian TS+LR,85,4,45,0.7272727272727273,True
+Riemannian TS+LR,86,3,45,0.7312252964426877,True
+Riemannian TS+LR,87,2,45,0.6047430830039526,False
+Riemannian TS+LR,90,1,45,0.6650197628458498,True
+Riemannian TS+LR,91,0,45,0.5,False
+Riemannian TS+LR,93,4,45,0.8448616600790514,True
+Riemannian TS+LR,94,3,45,0.7737154150197629,True
+Riemannian TS+LR,95,2,45,0.5217391304347826,False
+Riemannian TS+LR,96,1,45,0.5691699604743083,False
+Riemannian TS+LR,97,0,45,0.5839920948616601,False
+Riemannian TS+LR,98,4,45,0.5484189723320158,False
+Riemannian TS+LR,99,3,45,0.607707509881423,False
+Riemannian TS+LR,101,1,45,0.5207509881422925,False
+Riemannian TS+LR,102,1,42,0.5714285714285714,False
+Riemannian TS+LR,103,0,45,0.6383399209486166,False
+Riemannian TS+LR,105,4,45,0.6600790513833992,True
+Riemannian TS+LR,106,3,45,0.6101190476190476,False
+Riemannian TS+LR,107,2,45,0.6220238095238095,False
+Riemannian TS+LR,108,1,45,0.7302371541501976,True
+Riemannian TS+LR,109,0,45,0.5622529644268774,False

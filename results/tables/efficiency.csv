@@ -1,0 +1,3 @@
+model,cpu_ms_per_4s_window,parameters
+CSP+LDA,1.3942201149984612,
+EEGNet,6.731021024997972,2770.0

@@ -1,0 +1,2 @@
+model,strict_mean_%,leaky_mean_%,inflation_pts,wilcoxon_p
+EEGNet,74.56263396797378,75.18541944196231,0.6227854739885297,0.4314639982581804
